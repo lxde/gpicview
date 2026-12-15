@@ -86,7 +86,7 @@ msgstr "Vänd vågrätt"
 
 #: ../src/main-win.c:310 ../src/main-win.c:1466
 msgid "Flip Vertical"
-msgstr "Rotera lodrätt"
+msgstr "Vänd lodrätt"
 
 #: ../src/main-win.c:314 ../src/main-win.c:1468
 msgid "Open File"
@@ -123,8 +123,8 @@ msgid ""
 "(Warning: The quality of original image might be lost)"
 msgstr ""
 "Filnamnet du valde finns redan.\n"
-"Vill du skriva över den existerande filen?\n"
-"(Varning: originalfilens kvalité kan förloras)"
+"Vill du skriva över den befintliga filen?\n"
+"(Varning: bildens ursprungliga kvalitet kan försämras)"
 
 #: ../src/main-win.c:1360
 msgid "Writing this image format is not supported."
@@ -175,7 +175,7 @@ msgstr "Copyright © 2007 - 2025"
 
 #: ../src/main-win.c:1532
 msgid "Lightweight image viewer from LXDE project"
-msgstr "Lättviktig bildvisare från LXDE-projektet"
+msgstr "Resurssnål bildvisare från LXDE-projektet"
 
 #: ../src/pref.c:207
 msgid ""
@@ -199,15 +199,15 @@ msgstr "Alla filer"
 
 #: ../src/file-dlgs.c:103
 msgid "JPEG Quality:"
-msgstr "JPEG-kvalité:"
+msgstr "JPEG-kvalitet:"
 
 #: ../src/file-dlgs.c:104
 msgid ""
 "Lower quality values yield smaller file sizes,\n"
 "but the image quality will be poorer."
 msgstr ""
-"Lägre värden på kvalité innebär att filstorleken blir\n"
-"mindre men även att bildkvalitén blir sämre."
+"Lägre kvalitetsvärden ger mindre filer,\n"
+"men bildkvaliteten blir sämre."
 
 #: ../src/file-dlgs.c:122
 msgid "PNG Compression Level:"
@@ -218,8 +218,8 @@ msgid ""
 "Higher compression levels yield smaller file sizes,\n"
 "but takes more time to do the compression."
 msgstr ""
-"Högre kompressionsnivå innebär mindre\n"
-"filstorlek men tar längre tid att genomföra."
+"Högre komprimeringsnivåer ger mindre\n"
+"filer, men komprimeringen tar längre tid."
 
 #: ../gpicview.desktop.in.h:3
 msgid "View your images easily"
@@ -257,8 +257,8 @@ msgid ""
 "Rotate JPEG file by changing EXIF orientation value\n"
 "(only if EXIF orientation tag exists)"
 msgstr ""
-"Rotera bilder genom att uppdatera EXIF-värdet för rotering\n"
-"(endast om EXIF-etiketten för rotering existerar)"
+"Rotera JPEG-filen genom att ändra EXIF-värdet för orientering\n"
+"(endast om EXIF-taggen för orientering finns)"
 
 #: ../data/pref-dlg.ui.h:10
 msgid "Slideshow interval"
@@ -280,7 +280,7 @@ msgstr "%"
 
 #: ../data/pref-dlg.ui.h:15
 msgid "Make GPicView the default viewer for images"
-msgstr "Gör GPicview till standardvisare för bilder"
+msgstr "Gör GPicView till standardvisare för bilder"
 
 #: ../data/pref-dlg.ui.h:16
 msgid "Normal:"
